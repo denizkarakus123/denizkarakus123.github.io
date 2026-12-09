@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Deniz Karakus is a computer engineering student at McGill University interested in computer vision, computational imaging, and machine learning.">
+  <title>Deniz Karakus</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="site-name" href="#about">Deniz Karakus</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="intro" id="about" aria-labelledby="name">
+      <div>
+        <h1 id="name">Deniz Karakus</h1>
+        <p class="affiliation">Final-year computer engineering student<br>McGill University</p>
+        <div class="contact-links">
+          <a href="mailto:deniz.karakus@mail.mcgill.ca">Email</a>
+          <a href="https://www.linkedin.com/in/deniz-karakus1/">LinkedIn</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="assets/deniz-karakus.png" width="706" height="706" alt="Portrait of Deniz Karakus in a lab">
+      </div>
+      <p class="bio">My research interests lie at the intersection of computer vision, computational imaging, and machine learning. I am particularly interested in combining sensing physics with learned priors to recover otherwise unobservable properties of the physical world. My previous research spans digital holography, interpretability of recursive reasoning models, and latent skill learning for LLM agents.</p>
+    </section>
+
+    <section class="page-section" id="research" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+
+      <article class="research-entry with-media" id="trm">
+        <div class="research-copy">
+          <p class="venue">NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality</p>
+          <h3>Commit Early, Refine Later? Probing Recursive Reasoning in TRM</h3>
+          <p class="authors"><strong>Deniz Karakus</strong>, Joseph Cotnareanu, Mark Coates</p>
+          <p>On ARC-AGI-1, probing the model’s first outer-step state predicts eventual success almost as well as probing its final state.</p>
+          <div class="entry-links">
+            <a href="https://openreview.net/forum?id=Lo3Z1zqUhL">Paper</a>
+          </div>
+        </div>
+        <img class="research-media" src="assets/trm-teaser.png" width="1280" height="680" alt="An ARC puzzle passes through a Tiny Recursive Model. A probe reads the first latent state to predict whether the model will solve the puzzle.">
+      </article>
+
+      <article class="research-entry with-media" id="holorig">
+        <div class="research-copy">
+          <p class="venue">SPIE Photonics West 2027</p>
+          <h3>HoloRig</h3>
+          <p class="authors">J. Karakus, <strong>Deniz Karakus</strong>, E. Zeromskis</p>
+          <p>An open-source digital holography simulator for benchmarking phase reconstruction against known ground truth.</p>
+          <p class="release-status">Project link and code coming soon.</p>
+        </div>
+        <img class="research-media" src="assets/holorig-teaser.png" width="2400" height="690" alt="HoloRig reconstruction workflow showing a red blood cell, its hologram, Fourier filtering, a phase map, and the reconstructed 3D cell.">
+      </article>
+
+      <article class="research-entry" id="latent-skills">
+        <div class="research-copy">
+          <p class="venue">In preparation for ICML 2027</p>
+          <h3>Latent Skill Synthesis for LLM Agents</h3>
+          <p>Model merging for LLM agent skills represented as LoRA adapters.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="page-section" id="experience" aria-labelledby="experience-title">
+      <h2 id="experience-title">Experience</h2>
+      <ul class="experience-list">
+        <li>
+          <div class="organization"><h3>Huawei Canada Noah’s Ark Lab</h3><p>May 2026–Present</p></div>
+          <div><h4>Machine Learning Research Intern</h4><p>Developed a hypernetwork that encodes LLM agent skills as LoRA adapters so they can be combined through model merging.</p></div>
+        </li>
+        <li>
+          <div class="organization"><h3>McGill University</h3><p>Sep 2025–Aug 2026</p></div>
+          <div><h4>Undergraduate Researcher</h4><p>Probed Tiny Recursive Models and found that early latent states predict eventual task success.</p></div>
+        </li>
+        <li>
+          <div class="organization"><h3>Citibank</h3><p>May–Aug 2025</p></div>
+          <div><h4>Software Engineer Intern</h4><p>Fine-tuned retrieval models and built a text-to-SQL pipeline for equities data.</p></div>
+        </li>
+        <li>
+          <div class="organization"><h3>World Star Tech</h3><p>May–Aug 2024</p></div>
+          <div><h4>Embedded Software Engineer Intern</h4><p>Built a laser-line triangulation system for 3D surface reconstruction and automated focusing.</p></div>
+        </li>
+        <li>
+          <div class="organization"><h3>World Star Tech</h3><p>May–Aug 2023</p></div>
+          <div><h4>Software Engineer Intern</h4><p>Built a C# Android app that measures laser beam profiles by fitting 2D Gaussians to phone images.</p></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
